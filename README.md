@@ -29,14 +29,6 @@ A full-stack Project Management application built with:
 - Loading & Error States
 - Modal-based Create/Edit/View
 
-## 🎨 Frontend UI
-- Modern Dashboard Layout
-- Sidebar + Header
-- Professional Table Design
-- Responsive Design
-- Form Validation
-- Clean Authentication UI
-
 ---
 
 # 🛠 Tech Stack
@@ -55,7 +47,3 @@ A full-stack Project Management application built with:
 - React Router
 - Tailwind CSS
 - React Icons
-
----
-
-# 📂 Project Structure
